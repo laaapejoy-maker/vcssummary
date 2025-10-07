@@ -1,0 +1,47 @@
+body {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(255, 244, 251);
+    color: rgb(0, 0, 0);
+    margin: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(255, 0, 149);
+    background-color: rgb(204, 255, 255);
+    margin: 70px 70px;
+    padding: 20px;
+    border: 2px solid rgb(255, 87, 143);
+
+}
+
+.pengertian{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: rgb(253, 118, 213);
+    margin: 70px 120px;
+    padding: 40px;
+    border-radius: 50px;
+    border: 2px solid rgb(87, 221, 255);
+    gap: 2px;
+}
+
+.fungsi{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: rgb(253, 118, 213);
+    margin: 70px 120px;
+    padding: 40px;
+    border-radius: 50px;
+    border: 2px solid rgb(87, 221, 255);
+}
+
+.jenis{
+    text-align: center;
+    color: rgb(255, 255, 255);
+    background-color: rgb(253, 118, 213);
+    margin: 70px 120px;
+    padding: 10px;
+    border-radius: 50px;
+    border: 2px solid rgb(87, 221, 255);
+}
